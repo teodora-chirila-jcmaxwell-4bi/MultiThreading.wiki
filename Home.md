@@ -22,13 +22,17 @@ I processi che abbiamo descritto sino a ora vengono anche definiti PROCESSI PESA
 dai THRED che sono spesso chiamati PROCESSI LEGGERI.
 
 Il processo in evoluzione può essere visto come l’unione di due componenti:
+
 ◗ le risorse che utilizza, cioè quelle comprese nel suo spazio di indirizzamento;
+
 ◗ l’esecuzione del codice, cioè il flusso di evoluzione del programma che condivide la CPU con gli
 altri processi.
 
 Il sistema operativo gestisce questi due componenti in modo indipendente, e questa osservazione è
 alla base dei thread:
+
 ◗ la parte del processo alla quale viene assegnata la CPU viene definita processo leggero (thread);
+
 ◗ la parte del processo che possiede le risorse viene definita processo pesante (processo);
 
 In altre parole, un thread è un “segmento di codice” che viene eseguito in modo sequenziale all’interno di un processo pesante e tutti i thread defi niti all’interno di un processo ne condividono le risorse, risiedono nello stesso spazio di indirizzamento e hanno accesso a tutti i suoi dati.
