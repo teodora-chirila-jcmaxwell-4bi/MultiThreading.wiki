@@ -15,3 +15,7 @@ A fronte di questa operazione è anche possibile ottenere un numero intero, per 
 Nel caso del programma richiestoci dal professore il numero casuale da generare doveva essere compreso tra 100 e 300 quindi la sintassi sarà la seguente:
 
 `int random=100+(int)(Math.random()*300);`
+
+
+## @OVERRIDE  --> è una annotazione che nasce per soddisfare esigenze di pratiche di buona programmazione e facilitare il programmatore nel prevenire errori di difficile individuazione
+
