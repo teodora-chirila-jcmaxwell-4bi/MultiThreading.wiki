@@ -28,8 +28,7 @@ dai **THREAD** che sono spesso chiamati **PROCESSI LEGGERI**.
 ◗ l’esecuzione del codice, cioè il flusso di evoluzione del programma che condivide la CPU con gli
 altri processi.
 
-### Il sistema operativo gestisce questi due componenti in modo indipendente, e questa osservazione è
-### alla base dei thread:
+### Il sistema operativo gestisce questi due componenti in modo indipendente,e questa osservazione è alla base dei thread:
 
 ◗ la parte del processo alla quale viene assegnata la CPU viene definita processo leggero (thread);
 
