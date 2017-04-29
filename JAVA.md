@@ -18,7 +18,6 @@ Nel caso del programma richiestoci dal professore il numero casuale da generare 
 
 
  ## @OVERRIDE  
-
 ***
 --> 
 è una annotazione che nasce per soddisfare esigenze di pratiche di buona programmazione e facilitare il programmatore nel prevenire errori di difficile individuazione
