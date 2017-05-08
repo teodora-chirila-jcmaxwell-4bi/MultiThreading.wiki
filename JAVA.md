@@ -1,4 +1,4 @@
-In un programma è spesso necessario eseguire operazioni sui numeri; una di queste potrebbe essere la generazione di un numero casuale (o random nuber). In Java è possibile ottenere un numero casuale seguendo più strade differenti.Quella che ho scelto è di più facile comprensione per persone che come me non sono esperte nel linguaggio di programmazione java.
+In un programma è spesso necessario eseguire operazioni sui numeri; una di queste potrebbe essere la generazione di un numero casuale (o random number). In Java è possibile ottenere un numero casuale seguendo più strade differenti.Quella che ho scelto è di più facile comprensione per persone che come me non sono esperte nel linguaggio di programmazione java.
 #  Utilizzare Math.random()
 Consiste nell'utilizzo della classe Math e del suo metodo random() il quale restituisce un valore numerico casuale compreso tra 0.1 e 1.0. Quello che ci verrà restituito da Math.random(), quindi, è un numero decimale (o più correttamente un double) compreso nell'intervallo indicato. La sintassi è semplicissima:
 
