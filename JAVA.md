@@ -24,3 +24,35 @@ Nel caso del programma richiestoci dal professore il numero casuale da generare 
 è una annotazione che nasce per soddisfare esigenze di pratiche di buona programmazione e facilitare il programmatore nel prevenire errori di difficile individuazione
 
 ## I MONITOR
+Esiste una terminologia ben precisa riguardo la sincronizzazione dei thread. Nei vari testi che riguardano l'argomento, viene definito il concetto di monitor di un oggetto. 
+In Java ogni oggetto ha associato il proprio monitor, se contiene del codice sincronizzato. 
+A livello concettuale un monitor è un oggetto utilizzato come blocco di mutua esclusione per i thread, il che significa che solo un thread può "entrare" in un monitor in un determinato istante.
+I dati sono accessibili in mutua esclusione solo tramite la
+chiamata di una procedura del monitor:
+Quando un thread sta eseguendo una procedura del monitor,
+gli altri thread devono attendere
+Solo un thread alla volta pu`o eseguire un metodo
+synchronized su uno stesso oggetto:
+Prima di eseguirlo deve ottenere il lock (mutua esclusione)
+Appena uscito dal metodo il lock viene rilasciato
+Se un thread sta eseguendo un metodo synchronized altri
+thread non possono eseguire quel metodo o altri metodi
+synchronized sullo stesso oggetto
+Ma possono eseguire metodi non synchronized sullo stesso
+oggetto
+Il thread che sta eseguendo un metodo synchronized pu`o
+eseguire altri metodi synchronized sullo stesso oggetto
+
+synchronized
+
+Quando un thread deve eseguire un metodo synchronized su
+un oggetto si blocca finch´e non riesce ad ottenere il lock
+sull’oggetto
+Quando lo ottiene pu`o eseguire il metodo (e tutti gli altri
+metodi synchronized)
+Gli altri thread rimarranno bloccati finch´e il lock non viene
+rilasciato
+Quando il thread esce dal metodo synchronized rilascia
+automaticamente il lock
+A quel punto gli altri thread proveranno ad acquisire il lock
+Solo uno ci riuscir`a e gli altri torneranno in attesa
