@@ -1,7 +1,7 @@
 Un problema classico che doverosamente deve essere ricordato è quello che viene riportato con il nome di "problaa dei filosofi a cena". 
 Una possibile formulazione è la seguente: 
 cinque filosoi sono seduti attorno a un tavolo circolare, ciascuno di essi ha di fronte un piatto che necessita di DUE FORCHETTE per poter essere mangiato e sul tavolo vi sono in totale CINQUE FORCHETTE disposte come nell'immagine:
-![filosofi a cena](http://it.tinypic.com/r/vas3/9)
+[url=https://postimg.org/image/zfj5ig9xl/][img]https://s12.postimg.org/zfj5ig9xl/filosofi_a_cena.png[/img][/url]
 Ogni filosofo ha un comportamento che alterna due fasi: 
 * una fase in cui pensa, lasciando le forchette sul tavolo;
 * una fase in cui mangia, per la quale ha bisogno di avere in ciascuna mano una forchetta;
