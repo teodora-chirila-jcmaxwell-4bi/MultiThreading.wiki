@@ -63,3 +63,72 @@ Main Thread iniziata...
 Main THREAD terminata. Punteggio: 5
 
 BUILD SUCCESSFUL (total time: 10 seconds)
+
+
+SENZA SYNCHRONIZED
+
+Main Thread iniziata...
+
+TIC: 10: 
+
+TOE: 10:
+
+TAC: 10: 
+
+TOE: 9:  
+
+TIC: 9: 
+
+TOE: 8: 
+
+TAC: 9: 
+
+TOE: 7: 
+
+TIC: 8: 
+
+TOE: 6: 
+
+TAC: 8: 
+
+TOE: 5: 
+
+TIC: 7: 
+
+TOE: 4: 
+
+TAC: 7: 
+
+TOE: 3: 
+
+TIC: 6: 
+
+TOE: 2: 
+
+TAC: 6:  
+
+TOE: 1: 
+ 
+TIC: 5: 
+
+TAC: 5: 
+
+TIC: 4: 
+
+TAC: 4: 
+
+TIC: 3: 
+
+TAC: 3: 
+
+TIC: 2: 
+
+TAC: 2: 
+
+TIC: 1: 
+
+TAC: 1: 
+
+Main THREAD terminata. Punteggio: 0
+
+BUILD SUCCESSFUL (total time: 10 seconds)
