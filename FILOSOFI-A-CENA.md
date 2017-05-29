@@ -1,4 +1,4 @@
-Un problema classico che doverosamente deve essere ricordato è quello che viene riportato con il nome di "problaa dei filosofi a cena". 
+Un problema classico che doverosamente deve essere ricordato è quello che viene riportato con il nome di "problema dei filosofi a cena". 
 Una possibile formulazione è la seguente: 
 cinque filosoi sono seduti attorno a un tavolo circolare, ciascuno di essi ha di fronte un piatto che necessita di DUE FORCHETTE per poter essere mangiato e sul tavolo vi sono in totale CINQUE FORCHETTE disposte come nell'immagine:
 <a href='https://postimg.org/image/zfj5ig9xl/' target='_blank'><img src='https://s12.postimg.org/8hp8gppal/filosofi_a_cena.png' border='0' alt='filosofi a cena'/><br /><a target='_blank' href='https://postimage.io/index.php?lang=italian'>hostare immagini</a><br />
