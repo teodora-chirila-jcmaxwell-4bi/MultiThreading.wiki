@@ -40,7 +40,9 @@ Quando il thread viene risvegliato con notify:
 1. Se il thread corrente non possiede il mutex di x, lancia un’eccezione;
 2. Preleva un thread dalla coda di attesa di x e lo rende nuovamente eseguibile;
 3. Restituisce il controllo al chiamante.
+
 Quando il thread viene risvegliato con notifyAll:
+
 1. Se il thread corrente non possiede il mutex di x, lancia un’eccezione;
 2. Preleva tutti i thread dalla coda di attesa di x e li rende nuovamente eseguibili. Questi thread concorreranno per l’acquisizione del mutex di x;
 3. I thread che non sono riusciti ad acquisire il mutex di x verranno inseriti nuovamente nella lista d’attesa;
