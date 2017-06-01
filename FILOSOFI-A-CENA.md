@@ -19,3 +19,18 @@ Vediamo un esempio di funzionamento, supponendo che il filosofo quando ha fame e
 Cosa succede se contemporaneamente i cinque filosofi prendono la forchetta di sinistra?
 I filosofi muoiono di fame, in quanto il sistema andrebbe in _deadlock_: ciascun filosofo rimarrebbe con una sola forchetta in mano in attesa di un evento che non si potrà mai verificare.
 
+***
+
+
+
+## I METODI WAIT, NOTIFY E NOTIFYALL
+Questi metodi offrono maggiori funzionalità alla sincronizzazione tra thread con l’uso della parola chiave synchronized.
+Il metodo wait, chiamato su un oggetto x, mette il thread corrente in attesa che qualche altro thread chiami i metodi notify o notifyAll sullo stesso oggetto x. Wait è un metodo bloccante, e come tutti i metodi bloccanti solleva l’eccezione InterruptedException se interrotto. Quando viene chiamato il metodo wait su un thread, la JVM sospende il metodo e lo aggiunge alla coda d’attesa di thread. Quando viene chiamato il metodo wait, il thread deve possedere il mutex di this altrimenti verrà sollevata un’eccezione.
+Esiste una variante di wait che accetta come argomento un intero n che rappresenta dei millisecondi, questa versione consente di far uscire il thread corrente dopo n millisecondi.
+Possiamo schematizzare il comportamento di wait su un mutex x in questo modo:
+1. Se il thread corrente non possiede il mutex di x, lancia un’eccezione;
+2. Se lo stato di interruzione del thread corrente è vero, lancia un’eccezione;
+3.In un’unica operazione:
+* Mette il thread corrente nella lista di attesa di x;
+* Rilascia il mutex di x;
+* Sospende l’esecuzione del thread.
